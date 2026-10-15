@@ -1038,6 +1038,10 @@ body:has(.chat.noscrollbar) #bars {
     color: #CCC;
 }
 
+.chat .event.twitch.hidden-event.ads {
+    display: none;
+}
+
 
 
 

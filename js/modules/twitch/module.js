@@ -2319,7 +2319,7 @@ async function twitchAdRunMessage(data) {
             .map(el => [el.className, el])
     );
 
-    const classes = ['twitch', 'hidden-event', 'adrun'];
+    const classes = ['twitch', 'hidden-event', 'adrun', 'ads'];
 
     const adDuration = data.length_seconds ? data.length_seconds : data.lengthSeconds;
     const adLength = convertTime(adDuration * 1000);
