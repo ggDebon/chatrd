@@ -196,9 +196,9 @@ const twitchMessageHandlers = {
 
 
 
-    'Twitch.AdRun': (response) => {
-        twitchAdRunMessage(response.data);
-    },
+    //'Twitch.AdRun': (response) => {
+    //    twitchAdRunMessage(response.data);
+    //},
 
 
     'Twitch.AutoModMessageHeld': (response) => {
